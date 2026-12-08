@@ -14,7 +14,7 @@ class SettingsPage
 
         add_menu_page(
             __( 'Version List Settings', 'version-list' ),
-            __( 'Version List Settings', 'version-list' ),
+            __( 'Version List', 'version-list' ),
             'manage_options',
             'version-list-settings-page',
             [$this,'version_lists_settings_template_callback'],
